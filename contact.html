@@ -3,11 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/navigation.css"></rel>
     <link rel="stylesheet" href="css/styles.css"></rel>
     <link rel="stylesheet" href="css/contact.css"></rel>
-    <script src="script.js" defer></script>
     <script src="script.js" defer></script>
 </head>
 <body>
@@ -85,21 +83,9 @@
                 <input type="email" id="contact-emailo" name="email" placeholder="123bakery@bake.com" autocomplete="email" onkeyup="validateEmailo()" required> <br> <br>
                 <span id="emailo-error"></span>
             </div>
-            <div class="input-groupo">
-                <label for="full-nameo">Your Full Name</label>
-                <input type="text" id="full-nameo" name="full-name" placeholder="John Smith" onkeyup="validateNameo()" required>
-                <span id="nameo-error"></span>
-            </div>
-            <div class="input-groupo">
-                <label for="contact-emailo">Your Email</label>
-                <input type="email" id="contact-emailo" name="email" placeholder="123bakery@bake.com" autocomplete="email" onkeyup="validateEmailo()" required> <br> <br>
-                <span id="emailo-error"></span>
-            </div>
             <label for="date">Order Pickup Date (MM/DD/YYYY)</label>
             <input type="date" id="date" name="date" required>
             <br> <br>
-            <button onclick="return validateFormo()" type="submit">Submit Order</button>
-            <span id="submito-error"></span>
             <button onclick="return validateFormo()" type="submit">Submit Order</button>
             <span id="submito-error"></span>
         </fieldset>
@@ -114,10 +100,6 @@
         </div>
         <div class="input-group">
             <label for="email">Your Email</label>
-            <input type="email" id="contact-email" name="email" placeholder="123bakery@bake.com" onkeyup="validateEmail()" autocomplete="email" required>
-            <span id="email-error"></span>
-        </div>
-        <div class="input-group">
             <input type="email" id="contact-email" name="email" placeholder="123bakery@bake.com" onkeyup="validateEmail()" autocomplete="email" required>
             <span id="email-error"></span>
         </div>
