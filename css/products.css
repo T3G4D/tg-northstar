@@ -1,5 +1,4 @@
 main{
-    background-color:white;
     text-align:center;
     font-family:Cambria, serif;
 }
@@ -9,14 +8,12 @@ h2{
 }
 h3{
     width:fit-content;
-    color:black;
     margin:1rem auto;
     font-size:2.5rem;
     font-weight:550;
 }
 h4{
     width:fit-content;
-    color:black;
     text-decoration:underline #D88C5A;
     padding:0.5rem;
     margin:1rem auto;
@@ -28,7 +25,6 @@ h4{
     margin:1rem auto;
     padding:0.25rem;
     background-color:#FFF8F0;
-    color:black;
     font-size:1.5rem;
     font-weight:400;
     font-style:italic;
@@ -36,7 +32,12 @@ h4{
 p{
     width:fit-content;
     margin:1rem auto;
-    color:black;
     font-size:1.25rem;
     font-weight:400;
+}
+#menuwithallergens{
+    display:block;
+}
+#menuwithoutallergens{
+    display:none;
 }

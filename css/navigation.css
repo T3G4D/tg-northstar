@@ -6,7 +6,6 @@
     flex-direction:row;
     font-size:1.2rem;
     gap:20px;
-/*is this not literally how it was default*/
 }
 .flex-item{
     flex: 1 1 0;
